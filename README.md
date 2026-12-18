@@ -1,0 +1,47 @@
+# Georgian police cars for GTA V
+
+Three Georgian Patrol Police cars made as add-on vehicles for GTA V and a RAGE MP server.
+
+Police liveries, roof light bars, sirens, Georgian number plates, lamps, interiors, handling and the full game conversion.
+
+> The project files are private. This repository shows the finished cars.
+
+## Skoda Octavia IV
+
+White patrol car with the navy door band, yellow line, badge and unit numbers.
+
+![Skoda Octavia police car](renders/1-skoda-octavia.jpg)
+
+## BMW M5 E60
+
+Black with white lettering, blue grille lights and a low roof bar.
+
+![BMW M5 police car](renders/2-bmw-m5.jpg)
+
+## Toyota Corolla Hybrid
+
+The newest patrol car, white with the full side band and roof numbers.
+
+![Toyota Corolla police car](renders/3-toyota-corolla.jpg)
+
+## What went into each car
+
+- High-detail source models cut down to game-friendly polygon counts, keeping the shape
+- Livery, badge and plate textures drawn from real photos of the cars in Tbilisi
+- Roof light bars, emergency lights and siren setup
+- Georgian number plates and unit numbers
+- Game files: vehicles, handling, carcols and carvariations, packed as a DLC for RAGE MP
+
+## Built with
+
+Blender, Sollumz, CodeWalker, Python and PowerShell.
+
+## Credits
+
+Base 3D models, changed a lot for these police versions:
+
+- Skoda Octavia (2024) by geyges, Sketchfab
+- [2009 BMW M5](https://sketchfab.com/3d-models/f4e5d063bbd9473c89b5fc5f17283982) by lostbobcat4952812, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- [Toyota Corolla 2020](https://sketchfab.com/3d-models/toyota-corolla-2020-d9a75703bf834988826d28fc03a97601) by zapkolenko07, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+The game packs are not shared.
