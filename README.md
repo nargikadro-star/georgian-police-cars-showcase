@@ -1,6 +1,6 @@
 # Georgian police cars for GTA V
 
-Four Georgian Patrol Police cars made as add-on vehicles for GTA V and a RAGE MP server.
+Five Georgian Patrol Police cars made as add-on vehicles for GTA V and a RAGE MP server.
 
 Police liveries, roof light bars, sirens, Georgian number plates, lamps, interiors, handling and the full game conversion.
 
@@ -26,9 +26,15 @@ The newest patrol car, white with the full side band and roof numbers.
 
 ## Mercedes-AMG GT S
 
-Black pursuit car with white lettering, blue and red grille lights and a slim roof bar. The newest build, in game testing now.
+Black pursuit car with white lettering, blue and red grille lights and a slim roof bar.
 
 ![Mercedes-AMG GT S police car](renders/4-mercedes-amg-gt-s.jpg)
+
+## Mitsubishi L200
+
+White double cab pickup with the black door band, yellow line and a tailgate that drops down. The car number can be changed in the tuning menu. The newest build, not tested in the game yet.
+
+![Mitsubishi L200 police pickup](renders/5-mitsubishi-l200.jpg)
 
 ## What went into each car
 
@@ -50,5 +56,6 @@ Base 3D models, changed a lot for these police versions:
 - [2009 BMW M5](https://sketchfab.com/3d-models/f4e5d063bbd9473c89b5fc5f17283982) by lostbobcat4952812, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [Toyota Corolla 2020](https://sketchfab.com/3d-models/toyota-corolla-2020-d9a75703bf834988826d28fc03a97601) by zapkolenko07, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [Mercedes AMG GT](https://sketchfab.com/3d-models/51b0b85d3def408393978048c2095e36) by niev, Sketchfab
+- [Mitsubishi L200 Double Cab](https://sketchfab.com/3d-models/mitsubishi-l200-double-cab-91514abc6abe4621abd7928af4e44e9b) by niev, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 The game packs are not shared.
