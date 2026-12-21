@@ -36,6 +36,10 @@ White double cab pickup with the black door band, yellow line and a tailgate tha
 
 ![Mitsubishi L200 police pickup](renders/5-mitsubishi-l200.jpg)
 
+Under the bonnet sits a modelled 2.4 DI-D engine bay, and the cabin follows the real 2019 L200: dashboard, centre stack, gear lever, 4WD dial and seats.
+
+![Mitsubishi L200 engine bay and cabin](renders/5-mitsubishi-l200-inside.jpg)
+
 ## What went into each car
 
 - High-detail source models cut down to game-friendly polygon counts, keeping the shape
