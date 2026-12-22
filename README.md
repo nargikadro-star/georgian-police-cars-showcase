@@ -1,6 +1,6 @@
 # Georgian police cars for GTA V
 
-Five Georgian Patrol Police cars made as add-on vehicles for GTA V and a RAGE MP server.
+Six Georgian police cars made as add-on vehicles for GTA V and a RAGE MP server.
 
 Police liveries, roof light bars, sirens, Georgian number plates, lamps, interiors, handling and the full game conversion.
 
@@ -32,13 +32,19 @@ Black pursuit car with white lettering, blue and red grille lights and a slim ro
 
 ## Mitsubishi L200
 
-White double cab pickup with the black door band, yellow line and a tailgate that drops down. The car number can be changed in the tuning menu. The newest build, not tested in the game yet.
+White double cab pickup with the black door band, yellow line and a tailgate that drops down. The car number can be changed in the tuning menu. Not tested in the game yet.
 
 ![Mitsubishi L200 police pickup](renders/5-mitsubishi-l200.jpg)
 
 Under the bonnet sits a modelled 2.4 DI-D engine bay, and the cabin follows the real 2019 L200: dashboard, centre stack, gear lever, 4WD dial and seats.
 
 ![Mitsubishi L200 engine bay and cabin](renders/5-mitsubishi-l200-inside.jpg)
+
+## Ford Ranger XLT
+
+Dark grey special forces pickup with white lettering, a yellow line, wing stripes and blue and red lights in the grille. The 2019 front is modelled new: chrome frame, two slim bars and the Ford oval. Built to the real size, with the livery measured from real videos of the car. The newest build, not tested in the game yet.
+
+![Ford Ranger special forces pickup](renders/6-ford-ranger.jpg)
 
 ## What went into each car
 
@@ -61,5 +67,6 @@ Base 3D models, changed a lot for these police versions:
 - [Toyota Corolla 2020](https://sketchfab.com/3d-models/toyota-corolla-2020-d9a75703bf834988826d28fc03a97601) by zapkolenko07, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [Mercedes AMG GT](https://sketchfab.com/3d-models/51b0b85d3def408393978048c2095e36) by niev, Sketchfab
 - [Mitsubishi L200 Double Cab](https://sketchfab.com/3d-models/mitsubishi-l200-double-cab-91514abc6abe4621abd7928af4e44e9b) by niev, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- [Ford Ranger Double Cab Wildtrak](https://sketchfab.com/3d-models/bbd9a895025d4dd4acfeefc7587df296) by niev, Sketchfab
 
 The game packs are not shared.
