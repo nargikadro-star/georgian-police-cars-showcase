@@ -1,6 +1,6 @@
 # Georgian police cars for GTA V
 
-Seven Georgian police cars made as add-on vehicles for GTA V and a RAGE MP server.
+Eight Georgian police and special forces vehicles made as add-ons for GTA V and a RAGE MP server.
 
 Police liveries, roof light bars, sirens, Georgian number plates, lamps, interiors, handling and the full game conversion.
 
@@ -48,13 +48,27 @@ Dark grey special forces pickup with white lettering, a yellow line, wing stripe
 
 ## BMW M5 F10
 
-Black patrol car with white lettering, the police badge on the doors, 112 signs and a slim roof bar. The wheels, headlight rings and exhaust tips are modelled new. The newest build, not tested in the game yet.
+Black patrol car with white lettering, the police badge on the doors, 112 signs and a slim roof bar. The wheels, headlight rings and exhaust tips are modelled new. Not tested in the game yet.
 
 ![BMW M5 F10 police car](renders/7-bmw-m5-f10.jpg)
 
 The bonnet, boot and doors open. Under the bonnet sits a modelled twin turbo V8, and the cabin has working dials and the M steering wheel.
 
 ![BMW M5 F10 engine bay, boot and cabin](renders/7-bmw-m5-f10-inside.jpg)
+
+## Otokar Cobra
+
+Armoured car of the Georgian special forces. The hull is modelled new from dated photos and the maker's measurements, with the open roof turret, armour shields, caged tail lights and winch. The newest build, not tested in the game yet.
+
+![Otokar Cobra special forces armoured car](renders/8-otokar-cobra.jpg)
+
+Five paint versions, each one seen on a real Georgian Cobra: special forces dark blue-grey (2026), olive police car 701 (May 2008), olive police car with the blue POLICE sign (December 2008), army camouflage (May 2011) and army green (2020).
+
+![Otokar Cobra paint versions](renders/8-otokar-cobra-liveries.jpg)
+
+The side doors, back door and bonnet open. Inside are the green cabin with a working speedometer, folding seats in the back and an engine bay.
+
+![Otokar Cobra doors, cabin and engine bay](renders/8-otokar-cobra-inside.jpg)
 
 ## What went into each car
 
@@ -79,5 +93,6 @@ Base 3D models, changed a lot for these police versions:
 - [Mitsubishi L200 Double Cab](https://sketchfab.com/3d-models/mitsubishi-l200-double-cab-91514abc6abe4621abd7928af4e44e9b) by niev, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [Ford Ranger Double Cab Wildtrak](https://sketchfab.com/3d-models/bbd9a895025d4dd4acfeefc7587df296) by niev, Sketchfab
 - [2011 Alpina B5 BiTurbo (F10)](https://sketchfab.com/3d-models/2011-alpina-b5-biturbo-f10-1bbc44f148a24da8aeea139ef07f2040) by tonielpro520, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- [Otokar Cobra](https://sketchfab.com/3d-models/e963624d6d9f49f0ac478471060b0bf0) by yavuz_demirbag, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (tyres, rims, axles, springs and gun)
 
 The game packs are not shared.
