@@ -1,6 +1,6 @@
 # Georgian police cars for GTA V
 
-Six Georgian police cars made as add-on vehicles for GTA V and a RAGE MP server.
+Seven Georgian police cars made as add-on vehicles for GTA V and a RAGE MP server.
 
 Police liveries, roof light bars, sirens, Georgian number plates, lamps, interiors, handling and the full game conversion.
 
@@ -42,9 +42,19 @@ Under the bonnet sits a modelled 2.4 DI-D engine bay, and the cabin follows the 
 
 ## Ford Ranger XLT
 
-Dark grey special forces pickup with white lettering, a yellow line, wing stripes and blue and red lights in the grille. The 2019 front is modelled new: chrome frame, two slim bars and the Ford oval. Built to the real size, with the livery measured from real videos of the car. The newest build, not tested in the game yet.
+Dark grey special forces pickup with white lettering, a yellow line, wing stripes and blue and red lights in the grille. The 2019 front is modelled new: chrome frame, two slim bars and the Ford oval. Built to the real size, with the livery measured from real videos of the car. Not tested in the game yet.
 
 ![Ford Ranger special forces pickup](renders/6-ford-ranger.jpg)
+
+## BMW M5 F10
+
+Black patrol car with white lettering, the police badge on the doors, 112 signs and a slim roof bar. The wheels, headlight rings and exhaust tips are modelled new. The newest build, not tested in the game yet.
+
+![BMW M5 F10 police car](renders/7-bmw-m5-f10.jpg)
+
+The bonnet, boot and doors open. Under the bonnet sits a modelled twin turbo V8, and the cabin has working dials and the M steering wheel.
+
+![BMW M5 F10 engine bay, boot and cabin](renders/7-bmw-m5-f10-inside.jpg)
 
 ## What went into each car
 
@@ -68,5 +78,6 @@ Base 3D models, changed a lot for these police versions:
 - [Mercedes AMG GT](https://sketchfab.com/3d-models/51b0b85d3def408393978048c2095e36) by niev, Sketchfab
 - [Mitsubishi L200 Double Cab](https://sketchfab.com/3d-models/mitsubishi-l200-double-cab-91514abc6abe4621abd7928af4e44e9b) by niev, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [Ford Ranger Double Cab Wildtrak](https://sketchfab.com/3d-models/bbd9a895025d4dd4acfeefc7587df296) by niev, Sketchfab
+- [2011 Alpina B5 BiTurbo (F10)](https://sketchfab.com/3d-models/2011-alpina-b5-biturbo-f10-1bbc44f148a24da8aeea139ef07f2040) by tonielpro520, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 The game packs are not shared.
