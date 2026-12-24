@@ -1,6 +1,6 @@
 # Georgian police cars for GTA V
 
-Eight Georgian police and special forces vehicles made as add-ons for GTA V and a RAGE MP server.
+Nine Georgian police and special forces vehicles made as add-ons for GTA V and a RAGE MP server.
 
 Police liveries, roof light bars, sirens, Georgian number plates, lamps, interiors, handling and the full game conversion.
 
@@ -58,7 +58,7 @@ The bonnet, boot and doors open. Under the bonnet sits a modelled twin turbo V8,
 
 ## Otokar Cobra
 
-Armoured car of the Georgian special forces. The hull is modelled new from dated photos and the maker's measurements, with the open roof turret, armour shields, caged tail lights and winch. The newest build, not tested in the game yet.
+Armoured car of the Georgian special forces. The hull is modelled new from dated photos and the maker's measurements, with the open roof turret, armour shields, caged tail lights and winch. Not tested in the game yet.
 
 ![Otokar Cobra special forces armoured car](renders/8-otokar-cobra.jpg)
 
@@ -69,6 +69,16 @@ Five paint versions, each one seen on a real Georgian Cobra: special forces dark
 The side doors, back door and bonnet open. Inside are the green cabin with a working speedometer, folding seats in the back and an engine bay.
 
 ![Otokar Cobra doors, cabin and engine bay](renders/8-otokar-cobra-inside.jpg)
+
+## VW Touareg
+
+Black patrol SUV with white lettering, the police badge on the doors, red 112 signs, a slim roof bar and blue and red lights in the grille. The front and side signs follow a photo of the real car from September 2025, the back signs follow the black police BMW M5 F10. The newest build, not tested in the game yet.
+
+![VW Touareg police car](renders/9-vw-touareg.jpg)
+
+The bonnet, tailgate and doors open. Under the bonnet sits a modelled V6 TDI engine bay, and the cabin is modelled new, with its own dials, screen and gear lever.
+
+![VW Touareg engine bay, boot and cabin](renders/9-vw-touareg-inside.jpg)
 
 ## What went into each car
 
@@ -94,5 +104,6 @@ Base 3D models, changed a lot for these police versions:
 - [Ford Ranger Double Cab Wildtrak](https://sketchfab.com/3d-models/bbd9a895025d4dd4acfeefc7587df296) by niev, Sketchfab
 - [2011 Alpina B5 BiTurbo (F10)](https://sketchfab.com/3d-models/2011-alpina-b5-biturbo-f10-1bbc44f148a24da8aeea139ef07f2040) by tonielpro520, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - [Otokar Cobra](https://sketchfab.com/3d-models/e963624d6d9f49f0ac478471060b0bf0) by yavuz_demirbag, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (tyres, rims, axles, springs and gun)
+- [2011 Volkswagen Touareg](https://sketchfab.com/3d-models/a9d8eeb835cf4e10be03e32c99f54cfb) by niev, Sketchfab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 The game packs are not shared.
